@@ -4,36 +4,36 @@
   <img alt="Kartik Kumar — Software Developer" src="./assets/banner-light.svg" width="100%">
 </picture>
 
-<sub>BACKEND ENGINEERING &nbsp; · &nbsp; FULL-STACK DEVELOPMENT &nbsp; · &nbsp; SYSTEM DESIGN &nbsp; · &nbsp; COMPETITIVE PROGRAMMING</sub>
+Backend &amp; full-stack development · System design · Competitive programming
 
-### Tools & materials
+### Selected work
 
 <p>
-  <img alt="TypeScript" src="https://cdn.simpleicons.org/typescript/3178C6" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="JavaScript" src="https://cdn.simpleicons.org/javascript/C99800" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="C++" src="https://cdn.simpleicons.org/cplusplus/00599C" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="Python" src="https://cdn.simpleicons.org/python/3776AB" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="React" src="https://cdn.simpleicons.org/react/149ECA" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="Next.js" src="https://cdn.simpleicons.org/nextdotjs/888888" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="Node.js" src="https://cdn.simpleicons.org/nodedotjs/5FA04E" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="Express" src="https://cdn.simpleicons.org/express/888888" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="PostgreSQL" src="https://cdn.simpleicons.org/postgresql/4169E1" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="MongoDB" src="https://cdn.simpleicons.org/mongodb/47A248" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="Docker" src="https://cdn.simpleicons.org/docker/2496ED" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="Git" src="https://cdn.simpleicons.org/git/F05032" width="28" height="28"> &nbsp;&nbsp;
-  <img alt="GitHub Actions" src="https://cdn.simpleicons.org/githubactions/2088FF" width="28" height="28">
+  <a href="https://github.com/karTik-kuMar04/emberdb"><strong>EmberDB</strong></a> · In-memory key-value store in C++20<br>
+  <a href="https://github.com/karTik-kuMar04/api-crime-scene"><strong>API Crime Scene</strong></a> · Browser network forensics toolkit in development<br>
+  <a href="https://github.com/karTik-kuMar04/E-COMMERCE"><strong>InkVerse</strong></a> · Full-stack bookstore with cart and checkout
 </p>
 
-<sub>EXPLORING &nbsp; Java · Spring Boot</sub>
+### Stack
 
-### Activity
+<p>
+  <img alt="TypeScript" title="TypeScript" src="./assets/icons/typescript.svg" width="24" height="24"> &nbsp;
+  <img alt="JavaScript" title="JavaScript" src="./assets/icons/javascript.svg" width="24" height="24"> &nbsp;
+  <img alt="C++" title="C++" src="./assets/icons/cplusplus.svg" width="24" height="24"> &nbsp;
+  <img alt="Python" title="Python" src="./assets/icons/python.svg" width="24" height="24">
+</p>
+<p>
+  <img alt="React" title="React" src="./assets/icons/react.svg" width="24" height="24"> &nbsp;
+  <img alt="Next.js" title="Next.js" src="./assets/icons/nextdotjs.svg" width="24" height="24"> &nbsp;
+  <img alt="Node.js" title="Node.js" src="./assets/icons/nodedotjs.svg" width="24" height="24"> &nbsp;
+  <img alt="Express" title="Express" src="./assets/icons/express.svg" width="24" height="24"> &nbsp;
+  <img alt="PostgreSQL" title="PostgreSQL" src="./assets/icons/postgresql.svg" width="24" height="24"> &nbsp;
+  <img alt="MongoDB" title="MongoDB" src="./assets/icons/mongodb.svg" width="24" height="24"> &nbsp;
+  <img alt="Docker" title="Docker" src="./assets/icons/docker.svg" width="24" height="24"> &nbsp;
+  <img alt="Git" title="Git" src="./assets/icons/git.svg" width="24" height="24"> &nbsp;
+  <img alt="GitHub Actions" title="GitHub Actions" src="./assets/icons/githubactions.svg" width="24" height="24">
+</p>
 
-<a href="https://github.com/karTik-kuMar04">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
-    <img alt="View Kartik's GitHub contribution activity" src="./assets/activity-light.svg" width="100%">
-  </picture>
-</a>
+<sub>Exploring Java and Spring Boot</sub>
 
 [Explore repositories ↗](https://github.com/karTik-kuMar04?tab=repositories)

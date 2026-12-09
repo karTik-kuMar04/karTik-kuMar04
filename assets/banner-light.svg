@@ -1,15 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" role="img" aria-labelledby="title desc">
-<title id="title">Kartik Kumar — Software Developer</title>
-<desc id="desc">A study of intersecting orbital lines around a small violet focal point.</desc>
-<g fill="none" stroke="#b8add0" stroke-width="1.1" opacity=".8" transform="translate(659 140) rotate(-24)">
-  <ellipse rx="151" ry="64"/><ellipse rx="135" ry="81"/><ellipse rx="115" ry="99"/><ellipse rx="94" ry="117"/><ellipse rx="73" ry="135"/>
-</g>
-<g transform="translate(659 140)">
-  <circle r="5" fill="#6950a1"/>
-  <circle r="13" fill="none" stroke="#6950a1" opacity=".65"/>
-  <circle cx="119" cy="-67" r="3" fill="#6950a1"><animate attributeName="opacity" values=".4;1;.4" dur="5s" repeatCount="indefinite"/></circle>
-</g>
-<path d="M34 51h44" stroke="#6950a1" stroke-width="2"/>
-<text x="34" y="133" fill="#20202a" font-family="Georgia, 'Times New Roman', serif" font-size="69" letter-spacing="-2">Kartik Kumar</text>
-<text x="38" y="170" fill="#636271" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="3">SOFTWARE DEVELOPER</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-labelledby="title desc">
+  <title id="title">Kartik Kumar — Software Developer</title>
+  <desc id="desc">Lavender orbital contours form a tilted ring on a transparent canvas.</desc>
+  <style>@media (prefers-reduced-motion: reduce) { .moving { display: none; } }</style>
+  <path d="M21 53h34" stroke="#6c469f" stroke-width="2" stroke-linecap="round"/>
+  <text x="17" y="132" fill="#25222d" font-family="Georgia, Times New Roman, serif" font-size="79" letter-spacing="-2">Kartik Kumar</text>
+  <text x="22" y="177" fill="#5f596a" font-family="system-ui, sans-serif" font-size="30">Software Developer</text>
+  <g transform="translate(669 120) rotate(-24)">
+    <g fill="none" stroke="#a18ab9" stroke-width="1.15">
+      <ellipse cy="6.47" rx="145.98" ry="74.45"/>
+      <ellipse cy="17.68" rx="138.21" ry="70.49"/>
+      <ellipse cy="24.15" rx="124.76" ry="63.63"/>
+      <ellipse cy="24.15" rx="109.24" ry="55.71"/>
+      <ellipse cy="17.68" rx="95.79" ry="48.85"/>
+      <ellipse cy="6.47" rx="88.02" ry="44.89"/>
+      <ellipse cy="-6.47" rx="88.02" ry="44.89"/>
+      <ellipse cy="-17.68" rx="95.79" ry="48.85"/>
+      <ellipse cy="-24.15" rx="109.24" ry="55.71"/>
+      <ellipse cy="-24.15" rx="124.76" ry="63.63"/>
+      <ellipse cy="-17.68" rx="138.21" ry="70.49"/>
+      <ellipse cy="-6.47" rx="145.98" ry="74.45"/>
+    </g>
+    <ellipse cy="-11" rx="144" ry="73.44" fill="none" stroke="#6c469f" stroke-width="1.4"/>
+    <circle cx="-100.03" cy="35.64" r="7" fill="none" stroke="#6c469f" opacity=".55"/>
+    <circle cx="-100.03" cy="35.64" r="3.3" fill="#6c469f"/>
+    <g class="moving" transform="translate(144 -11)">
+      <circle r="3.5" fill="#6c469f">
+        <animateMotion dur="22s" repeatCount="indefinite" path="M0 0 A144 73.44 0 1 1 -288 0 A144 73.44 0 1 1 0 0"/>
+      </circle>
+    </g>
+  </g>
 </svg>

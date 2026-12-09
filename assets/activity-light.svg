@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 154" role="img" aria-labelledby="title">
-<title id="title">GitHub contribution activity</title>
-<text x="0" y="20" fill="#636271" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">CONTRIBUTION ACTIVITY</text>
-<text x="0" y="75" fill="#20202a" font-family="Georgia, serif" font-size="27">Explore the contribution history ↗</text>
-<path d="M0 105h840" stroke="#6950a1" opacity=".35"/>
-</svg>
