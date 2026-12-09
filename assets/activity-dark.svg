@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" role="img" aria-labelledby="title">
-<title id="title">GitHub activity snapshot</title>
-<rect x="1" y="1" width="838" height="246" rx="16" fill="#101b25" stroke="#273e4b"/>
-<text x="26" y="32" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#86e4ce">DEVELOPMENT ACTIVITY / PUBLIC SNAPSHOT</text>
-<text x="26" y="108" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ecf3f7">Activity data will appear after the first workflow run.</text>
-<text x="26" y="143" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#9eb4c0">No sample or fabricated metrics are displayed.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 154" role="img" aria-labelledby="title">
+<title id="title">GitHub contribution activity</title>
+<text x="0" y="20" fill="#aca8b8" font-family="Arial, sans-serif" font-size="12" letter-spacing="2">CONTRIBUTION ACTIVITY</text>
+<text x="0" y="75" fill="#f0eef5" font-family="Georgia, serif" font-size="27">Explore the contribution history ↗</text>
+<path d="M0 105h840" stroke="#bba7e7" opacity=".35"/>
 </svg>

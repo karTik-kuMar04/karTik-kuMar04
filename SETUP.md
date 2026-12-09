@@ -1,15 +1,7 @@
-# Installation
+# Profile setup
 
-1. Create a public repository named `karTik-kuMar04` under your GitHub account (or use the existing profile repository).
-2. Copy `README.md`, `assets/`, `scripts/` and `.github/` into the repository root. The hidden `.github` directory is required for the scheduled workflow.
-3. Commit and push to the default branch.
-4. Open Actions → Update profile activity → Run workflow. Approve/enable workflows if GitHub prompts you. The workflow requests contents: write to commit the two generated assets; organization or repository policies may prevent pushes. It runs daily at approximately 02:24 UTC thereafter, subject to GitHub scheduling delays. No personal access token is required for the public REST metrics. The optional contribution calendar depends on the permissions of the automatic token; if unavailable, the cards show public account metrics without a graph.
-5. Visit your public profile: https://github.com/karTik-kuMar04
+Place this repository in the public `karTik-kuMar04/karTik-kuMar04` repository and enable GitHub Actions. The activity workflow runs daily at 02:24 UTC and can also be started with **Actions → Update profile activity → Run workflow**. It uses the automatic GitHub token and commits only the two activity SVGs. Repository settings must allow Actions to write contents.
 
-## Editing
+The initial activity artwork links to the contribution history without showing invented data. A successful workflow run replaces it with the real contribution calendar. If the API or token is unavailable, the workflow fails and leaves the existing artwork untouched. GitHub's contribution visibility settings determine what the calendar contains.
 
-- Edit `README.md` to change your introduction, skills and projects.
-- Edit the banner SVG files to change typography and colors.
-- GitHub's supported `<picture>` markup selects light/dark assets. Actual rendering can depend on theme/browser.
-- The project links were taken from prior resume details and should be checked before publishing. The workshop projects are not linked because their URLs were not established.
-- No live API numbers are included in this initial package: the first workflow run generates them. GitHub Actions and actual rendering on GitHub must be tested after upload.
+The artwork uses system fonts and transparent backgrounds. The technology icons are served by Simple Icons; their availability depends on that service. Java and Spring Boot are listed separately as topics being explored. Project links can be added after their repositories and descriptions are verified.
