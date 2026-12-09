@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" role="img" aria-labelledby="title">
+<title id="title">GitHub activity snapshot</title>
+<rect x="1" y="1" width="838" height="246" rx="16" fill="#101b25" stroke="#273e4b"/>
+<text x="26" y="32" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#86e4ce">DEVELOPMENT ACTIVITY / PUBLIC SNAPSHOT</text>
+<text x="26" y="108" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ecf3f7">Activity data will appear after the first workflow run.</text>
+<text x="26" y="143" font-family="Arial, sans-serif" font-size="15" font-weight="400" fill="#9eb4c0">No sample or fabricated metrics are displayed.</text>
+</svg>
